@@ -8,20 +8,21 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap top-row">
+  <p id="demo" class="demo" hidden>Demo data: real club names with simulated results and fictional players. Run the live pipeline to replace it.</p>
+  <div class="shell">
+    <aside class="side">
       <h1>Football Insights</h1>
+      <nav class="tabs" aria-label="Sections"></nav>
       <div class="filter" role="radiogroup" aria-label="Competition">
-        <button role="radio" data-comp="ALL" aria-checked="true">All matches</button>
+        <button role="radio" data-comp="ALL" aria-checked="true">All competitions</button>
         <button role="radio" data-comp="PL" aria-checked="false">Premier League</button>
         <button role="radio" data-comp="PD" aria-checked="false">La Liga</button>
         <button role="radio" data-comp="CL" aria-checked="false">Champions League</button>
       </div>
-    </div>
-    <div class="wrap"><nav class="tabs" aria-label="Sections"></nav></div>
-  </header>
-  <p id="demo" class="demo" hidden>Demo data: real club names with simulated results and fictional players. Run the live pipeline to replace it.</p>
-  <main class="wrap" id="view" tabindex="-1"><p class="note">Loading…</p></main>
+    </aside>
+    <main id="view" tabindex="-1"><p class="note">Loading…</p></main>
+    <aside class="rail" id="rail" aria-label="Quick look"></aside>
+  </div>
   <script src="app.js"></script>
 </body>
 </html>

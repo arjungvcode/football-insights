@@ -1,9 +1,9 @@
 // Football Insights: static dashboard. Reads data/{predictions,highlights,metrics}.json; keeps "Dad vs. AI" in localStorage.
 const COMP = { PL: "Premier League", PD: "La Liga", CL: "Champions League" };
-const TABS = [["highlights", "Highlights of the week"], ["matchday", "Matchday"], ["dad", "Dad vs. The AI"], ["model", "Model performance"]];
+const TABS = [["matchday", "Matchday"], ["highlights", "Highlights of the week"], ["dad", "Dad vs. The AI"], ["model", "Model performance"]];
 const WORD = { H: "Home", D: "Draw", A: "Away" };
 const STORE = "pitchoracle.v1";
-const state = { comp: "ALL", tab: "highlights", D: null, picks: {}, settled: {} };
+const state = { comp: "ALL", tab: "matchday", D: null, picks: {}, settled: {} };
 
 const $ = (s) => document.querySelector(s);
 // ---- tiny DOM helper (text is always set as text, never as HTML)
@@ -49,7 +49,7 @@ function adjust(p, w, dx) {
   return { H: q[0] / s, D: q[1] / s, A: q[2] / s };
 }
 
-function matchCard(m) {
+function matchBody(m) {
   const bar = h("div", { class: "bar" }, h("i", { class: "h" }), h("i", { class: "d" }), h("i", { class: "a" }));
   const nums = ["H", "D", "A"].map((k) => h("b", {}));
   const pickEl = h("b", {});
@@ -81,23 +81,18 @@ function matchCard(m) {
   }
   const reset = h("button", { class: "btn", type: "button", onclick: () => { for (const k in ctl) ctl[k].input.value = 0; update(); } }, "Reset");
 
-  return h("article", { class: "card" },
-    h("div", { class: "row between" },
-      h("span", { class: "tag" }, COMP[m.competition]),
-      m.low_confidence && h("span", { class: "tag warn", title: "The model is trained on league matches, so Champions League calls rely more on Elo ratings." }, "Lower confidence"),
-      h("span", { class: "muted sm" }, day(m.date))),
-    h("div", { class: "row between" },
-      h("div", { class: "row" }, badge(m.home), h("h3", {}, m.home)),
-      h("div", { class: "row" }, h("h3", {}, m.away), badge(m.away))),
+  const fin = m.status === "finished";
+  return h("div", { class: "body" },
+    m.low_confidence && h("p", { class: "tag warn", title: "The model is trained on league matches, so Champions League calls rely more on Elo ratings." }, "Lower confidence: Champions League"),
     bar,
     h("div", { class: "pct" },
       h("span", { class: "h" }, "Home ", nums[0]), h("span", { class: "d" }, "Draw ", nums[1]), h("span", { class: "a" }, "Away ", nums[2])),
-    h("p", { class: "sm" }, "Model pick: ", pickEl, " ", adjTag),
-    h("ul", { class: "story" }, m.storyline.map((s) => {
+    h("p", { class: "sm" }, fin ? `Model said ${pickText(m, m.pick)}: ${m.pick === m.actual ? "right" : "wrong"}.` : ["Model pick: ", pickEl, " ", adjTag]),
+    !fin && h("ul", { class: "story" }, (m.storyline || []).map((s) => {
       const t = s.match(/^(.*?\)):\s(.*)$/);
       return h("li", {}, t ? [h("strong", {}, t[1]), ": " + t[2]] : s);
     })),
-    h("details", { class: "whatif" }, h("summary", {}, "What if…?"), h("div", { class: "sliders" }, sliders, reset)));
+    !fin && h("details", { class: "whatif" }, h("summary", {}, "What if…?"), h("div", { class: "sliders" }, sliders, reset)));
 }
 
 // ---- views
@@ -121,18 +116,56 @@ function viewHighlights() {
   ];
 }
 
+const n100 = (x) => Math.round(x * 100);
+function matchRow(m) {
+  const fin = m.status === "finished", ok = m.pick === m.actual;
+  const mid = fin
+    ? h("span", { class: "mid" }, h("b", { class: "score-now" }, m.score.replace("-", " - ")), h("small", { class: ok ? "ok-text" : "bad-text" }, ok ? "AI right" : "AI wrong"))
+    : h("span", { class: "mid" }, h("span", { class: "nums", role: "img", "aria-label": `Home ${pct(m.probs.H)}, draw ${pct(m.probs.D)}, away ${pct(m.probs.A)}` },
+        h("b", { class: "h" }, n100(m.probs.H)), h("b", { class: "d" }, n100(m.probs.D)), h("b", { class: "a" }, n100(m.probs.A))),
+      h("small", {}, "home · draw · away"));
+  return h("details", { class: "mrow" },
+    h("summary", {},
+      h("span", { class: "st" }, fin ? "FT" : m.low_confidence ? "CL*" : ""),
+      h("span", { class: "tm home" }, h("span", {}, m.home), badge(m.home)),
+      mid,
+      h("span", { class: "tm away" }, badge(m.away), h("span", {}, m.away))),
+    matchBody(m));
+}
+
 function viewMatchday() {
   const all = state.D.pred.matches.filter(inComp);
-  const up = all.filter((m) => m.status === "upcoming").sort((a, b) => a.date.localeCompare(b.date));
-  const fin = all.filter((m) => m.status === "finished").sort((a, b) => b.date.localeCompare(a.date)).slice(0, 12);
+  const ds = [...new Set(all.map((m) => m.date))].sort();
+  if (!ds.length) return [h("div", { class: "empty" }, "No matches for this competition in the data window.")];
+  const snap = (d) => ds.find((x) => x >= d) ?? ds[ds.length - 1];
+  const today = state.D.pred.generated;
+  state.date = ds.includes(state.date) ? state.date : snap(state.date || today);
+  const i = ds.indexOf(state.date), step = (k) => { state.date = ds[i + k]; render(); };
+  const nav = h("div", { class: "datebar" },
+    h("button", { class: "btn", type: "button", "aria-label": "Previous match day", disabled: i === 0, onclick: () => step(-1) }, "‹"),
+    h("div", { class: "dlabel", "aria-live": "polite" }, h("b", {}, state.date === today ? "Today" : day(state.date)), state.date === today && h("span", { class: "muted sm" }, day(state.date))),
+    h("button", { class: "btn", type: "button", disabled: state.date === snap(today), onclick: () => { state.date = snap(today); render(); } }, "Today"),
+    h("button", { class: "btn", type: "button", "aria-label": "Next match day", disabled: i === ds.length - 1, onclick: () => step(1) }, "›"));
+  const day_ = all.filter((m) => m.date === state.date);
+  const groups = Object.keys(COMP).map((c) => [c, day_.filter((m) => m.competition === c)]).filter(([, l]) => l.length);
   return [
-    h("h2", {}, "Upcoming matches"),
-    h("p", { class: "note sm", style: "margin-bottom:1rem;max-width:68ch" }, "The percentage beside each reason is how much it moves the pick's probability: + helps the pick, − works against it. Elo is a club strength rating."),
-    up.length ? h("div", { class: "grid" }, up.map(matchCard)) : h("div", { class: "empty" }, "No upcoming matches for this competition in the next 10 days."),
-    h("h2", {}, "Recent results vs. the model's call"),
-    fin.length ? h("div", { class: "card" }, fin.map((m) => h("div", { class: "fx" },
-      h("div", {}, h("p", {}, `${m.home} ${m.score} ${m.away}`), h("p", { class: "muted sm" }, `${COMP[m.competition]} · ${day(m.date)}`)),
-      h("p", { class: "sm " + (m.pick === m.actual ? "ok-text" : "bad-text") }, `Model said ${pickText(m, m.pick)}: ${m.pick === m.actual ? "right" : "wrong"}`)))) : h("div", { class: "empty" }, "No recent results yet."),
+    nav,
+    ...groups.map(([c, list]) => h("section", { class: "lg" }, h("h2", {}, COMP[c]), h("div", { class: "card list" }, list.map(matchRow)))),
+    h("p", { class: "note sm", style: "margin-top:1rem;max-width:68ch" }, "Tap a match for the model's reasons. The percentage beside each reason is how much it moves the pick's probability: + helps the pick, − works against it. Elo is a club strength rating. CL* marks Champions League games, where the model is less sure."),
+  ];
+}
+
+function railView() {
+  const hl = state.D.high, M = state.D.metrics;
+  const pows = Object.entries(hl.player_of_week).filter(([c]) => state.comp === "ALL" || c === state.comp);
+  return [
+    h("section", { class: "card" }, h("h2", {}, "Players of the week"),
+      pows.length ? pows.map(([, p]) => h("button", { class: "prow", type: "button", onclick: () => go("highlights") },
+        badge(p.team), h("span", {}, h("b", {}, p.name), h("small", { class: "muted" }, `${p.team} ${p.result} ${p.opponent}`)), h("i", {}, p.impact.toFixed(1))))
+        : h("p", { class: "note sm" }, "No standout performances in this window yet.")),
+    h("section", { class: "card" }, h("h2", {}, "How reliable is it?"),
+      h("p", { class: "sm" }, `The model has called ${pct(M.overall.model.accuracy)} of unseen league matches right, against ${pct(M.overall.baseline.accuracy)} for a simple rating-only baseline.`),
+      h("button", { class: "btn", type: "button", onclick: () => go("model") }, "See the scores")),
   ];
 }
 
@@ -217,6 +250,9 @@ const VIEWS = { highlights: viewHighlights, matchday: viewMatchday, dad: viewDad
 function render() {
   const view = $("#view");
   view.replaceChildren(...VIEWS[state.tab]().flat().filter(Boolean));
+  const rail = $("#rail");
+  rail.hidden = state.tab !== "matchday";
+  rail.replaceChildren(...(rail.hidden ? [] : railView()));
   $(".tabs").replaceChildren(...TABS.map(([id, label]) => h("button", { type: "button", "aria-current": state.tab === id ? "page" : null, onclick: () => go(id) }, label)));
   document.querySelectorAll(".filter button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.comp === state.comp)));
 }
