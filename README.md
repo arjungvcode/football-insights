@@ -74,6 +74,19 @@ x (1 + up to 50% for a stronger opponent) + 2 for a decisive contribution. Missi
 Enable GitHub Pages with source "GitHub Actions". `weekly_update.yml` runs every Monday with no secrets,
 refreshes everything, commits the JSON, and redeploys `web/`.
 
+## Keeping it running
+
+Free to host: public-repo Actions and Pages cost nothing, and the weekly run uses no keys and no AI calls.
+
+- **Schedule stopped?** GitHub pauses scheduled workflows after about 60 days without repo activity and emails you.
+  Open the **Actions** tab, pick **Weekly update**, and click **Enable workflow**, then **Run workflow**.
+- **A run failed?** The site keeps the last good data. Open the failed run and read the red step. Usually an
+  ESPN or FPL endpoint changed or timed out; re-run it first.
+- **Club name warning ("no rating for ...")?** Add a row to `data/team_map.csv`: the name as ESPN spells it,
+  then the football-data.co.uk or ClubElo spelling (`Hull City,Hull`). Commit, then re-run the workflow.
+- **New season?** Check the first few runs: the match list can be thin in summer, and promoted clubs may need a
+  `team_map.csv` row.
+
 ## Known limits
 
 - Only 9 of 36 Champions League clubs have domestic history here, so UCL predictions are rough and flagged low confidence.
