@@ -1,0 +1,222 @@
+{
+ "demo": false,
+ "generated": "2026-12-09",
+ "elo_source": "self",
+ "window": {
+  "from": "2026-12-02",
+  "to": "2026-12-09"
+ },
+ "player_of_week": {
+  "PL": {
+   "name": "Jean-Philippe Mateta",
+   "team": "Crystal Palace",
+   "competition": "PL",
+   "opponent": "Aston Villa",
+   "result": "3-3",
+   "outcome": "D",
+   "impact": 19.1,
+   "tags": [
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 0.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": null,
+    "sot": 0.0,
+    "bonus": 3.0,
+    "minutes": 77.0
+   },
+   "takeaway": "Jean-Philippe Mateta scored twice as Crystal Palace drew with Aston Villa 3-3. Aston Villa are rated 207 Elo points higher, so this was a big result."
+  },
+  "CL": {
+   "name": "David Jurásek",
+   "team": "Slavia Prague",
+   "competition": "CL",
+   "opponent": "Bayern Munich",
+   "result": "5-3",
+   "outcome": "W",
+   "impact": 17.0,
+   "tags": [
+    "Midfield Engine",
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 2.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 3.0,
+    "sot": 2.0,
+    "bonus": 0.0,
+    "minutes": 86.0
+   },
+   "takeaway": "David Jurásek scored twice and set up 2 as Slavia Prague beat Bayern Munich 5-3."
+  },
+  "PD": {
+   "name": "Abde Ezzalzouli",
+   "team": "Real Betis",
+   "competition": "PD",
+   "opponent": "Atlético Madrid",
+   "result": "6-5",
+   "outcome": "W",
+   "impact": 14.4,
+   "tags": [
+    "Midfield Engine",
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 0.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 3.0,
+    "sot": 3.0,
+    "bonus": 0.0,
+    "minutes": 90.0
+   },
+   "takeaway": "Abde Ezzalzouli scored twice as Real Betis beat Atlético Madrid 6-5."
+  }
+ },
+ "standouts": [
+  {
+   "name": "Bruno Fernandes",
+   "team": "Man Utd",
+   "competition": "PL",
+   "opponent": "Coventry City",
+   "result": "3-1",
+   "outcome": "W",
+   "impact": 16.9,
+   "tags": [
+    "Midfield Engine"
+   ],
+   "stats": {
+    "goals": 1.0,
+    "assists": 2.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": null,
+    "sot": 0.0,
+    "bonus": 3.0,
+    "minutes": 90.0
+   },
+   "takeaway": "Bruno Fernandes scored and set up 2 as Man Utd beat Coventry City 3-1."
+  },
+  {
+   "name": "Dominic Calvert-Lewin",
+   "team": "Leeds",
+   "competition": "PL",
+   "opponent": "Ipswich Town",
+   "result": "2-1",
+   "outcome": "W",
+   "impact": 16.3,
+   "tags": [
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 0.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": null,
+    "sot": 0.0,
+    "bonus": 3.0,
+    "minutes": 90.0
+   },
+   "takeaway": "Dominic Calvert-Lewin scored twice as Leeds beat Ipswich Town 2-1."
+  },
+  {
+   "name": "Zini",
+   "team": "AEK Athens",
+   "competition": "CL",
+   "opponent": "Galatasaray",
+   "result": "3-3",
+   "outcome": "D",
+   "impact": 13.5,
+   "tags": [
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 0.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 3.0,
+    "sot": 2.0,
+    "bonus": 0.0,
+    "minutes": 45.0
+   },
+   "takeaway": "Zini scored twice as AEK Athens drew with Galatasaray 3-3."
+  },
+  {
+   "name": "Baris Alper Yilmaz",
+   "team": "Galatasaray",
+   "competition": "CL",
+   "opponent": "AEK Athens",
+   "result": "3-3",
+   "outcome": "D",
+   "impact": 13.0,
+   "tags": [
+    "Brace Maker"
+   ],
+   "stats": {
+    "goals": 2.0,
+    "assists": 0.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 4.0,
+    "sot": 2.0,
+    "bonus": 0.0,
+    "minutes": 89.0
+   },
+   "takeaway": "Baris Alper Yilmaz scored twice as Galatasaray drew with AEK Athens 3-3."
+  },
+  {
+   "name": "Nelson Deossa",
+   "team": "Real Betis",
+   "competition": "PD",
+   "opponent": "Atlético Madrid",
+   "result": "6-5",
+   "outcome": "W",
+   "impact": 11.7,
+   "tags": [
+    "Midfield Engine"
+   ],
+   "stats": {
+    "goals": 1.0,
+    "assists": 1.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 2.0,
+    "sot": 2.0,
+    "bonus": 0.0,
+    "minutes": 90.0
+   },
+   "takeaway": "Nelson Deossa scored and set up 1 as Real Betis beat Atlético Madrid 6-5."
+  },
+  {
+   "name": "Arda Güler",
+   "team": "Real Madrid",
+   "competition": "PD",
+   "opponent": "Real Sociedad",
+   "result": "4-0",
+   "outcome": "W",
+   "impact": 11.5,
+   "tags": [
+    "Midfield Engine"
+   ],
+   "stats": {
+    "goals": 1.0,
+    "assists": 2.0,
+    "xg": 0.0,
+    "xa": 0.0,
+    "shots": 1.0,
+    "sot": 1.0,
+    "bonus": 0.0,
+    "minutes": 80.0
+   },
+   "takeaway": "Arda Güler scored and set up 2 as Real Madrid beat Real Sociedad 4-0."
+  }
+ ]
+}

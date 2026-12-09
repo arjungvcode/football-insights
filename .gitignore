@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+data/matches.csv
+data/players.csv
+data/model.joblib
+data/cache/
+data/meta.json
+node_modules/

@@ -1,0 +1,66 @@
+{
+ "demo": false,
+ "elo_source": "self",
+ "generated": "2026-12-09",
+ "split": {
+  "train": [
+   "2020-09-12",
+   "2024-12-26",
+   3395
+  ],
+  "validation": [
+   "2024-12-26",
+   "2025-12-20",
+   728
+  ],
+  "test": [
+   "2025-12-20",
+   "2026-12-07",
+   728
+  ]
+ },
+ "overall": {
+  "model": {
+   "log_loss": 1.0413,
+   "brier": 0.6253,
+   "accuracy": 0.4808,
+   "n": 728
+  },
+  "baseline": {
+   "log_loss": 1.0286,
+   "brier": 0.6164,
+   "accuracy": 0.4725,
+   "n": 728
+  }
+ },
+ "by_league": {
+  "PL": {
+   "model": {
+    "log_loss": 1.0819,
+    "brier": 0.656,
+    "accuracy": 0.4373,
+    "n": 359
+   },
+   "baseline": {
+    "log_loss": 1.0562,
+    "brier": 0.6406,
+    "accuracy": 0.4457,
+    "n": 359
+   }
+  },
+  "PD": {
+   "model": {
+    "log_loss": 1.0018,
+    "brier": 0.5955,
+    "accuracy": 0.523,
+    "n": 369
+   },
+   "baseline": {
+    "log_loss": 1.0017,
+    "brier": 0.5929,
+    "accuracy": 0.4986,
+    "n": 369
+   }
+  }
+ }
+}
