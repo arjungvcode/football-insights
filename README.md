@@ -37,10 +37,10 @@ football-insights/
 <!-- BENCHMARK -->
 | | Log-loss | Brier | Accuracy |
 |---|---|---|---|
-| Model | 1.0413 | 0.6253 | 48.1% |
-| Elo baseline | 1.0286 | 0.6164 | 47.2% |
+| Model | 1.0449 | 0.6276 | 47.1% |
+| Elo baseline | 1.0313 | 0.6184 | 46.8% |
 
-<sub>Test set: 728 matches, 2025-12-20 to 2026-12-07. Lower log-loss and Brier are better.</sub>
+<sub>Test set: 731 matches, 2025-12-27 to 2026-12-14. Lower log-loss and Brier are better.</sub>
 <!-- /BENCHMARK -->
 
 ## Try it now (no API key)

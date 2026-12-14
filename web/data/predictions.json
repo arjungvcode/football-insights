@@ -1,6 +1,6 @@
 {
  "demo": false,
- "generated": "2026-12-09",
+ "generated": "2026-12-14",
  "elo_source": "self",
  "whatif": {
   "features": [
@@ -9,16 +9,16 @@
   ],
   "coef": [
    [
-    0.00313,
-    0.36145
+    0.00314,
+    0.36354
    ],
    [
-    -0.00012,
-    -0.03932
+    -0.0001,
+    -0.03768
    ],
    [
-    -0.00301,
-    -0.32213
+    -0.00304,
+    -0.32586
    ]
   ]
  },
@@ -30,9 +30,9 @@
    "home": "Athletic Club",
    "away": "Espanyol",
    "probs": {
-    "H": 0.542,
-    "D": 0.265,
-    "A": 0.193
+    "H": 0.575,
+    "D": 0.252,
+    "A": 0.172
    },
    "pick": "H",
    "status": "finished",
@@ -47,9 +47,9 @@
    "home": "Manchester City",
    "away": "Fulham",
    "probs": {
-    "H": 0.68,
-    "D": 0.189,
-    "A": 0.131
+    "H": 0.706,
+    "D": 0.187,
+    "A": 0.107
    },
    "pick": "H",
    "status": "finished",
@@ -64,9 +64,9 @@
    "home": "Aston Villa",
    "away": "Sunderland",
    "probs": {
-    "H": 0.624,
-    "D": 0.183,
-    "A": 0.193
+    "H": 0.633,
+    "D": 0.176,
+    "A": 0.19
    },
    "pick": "H",
    "status": "finished",
@@ -81,9 +81,9 @@
    "home": "AFC Bournemouth",
    "away": "Nottingham Forest",
    "probs": {
-    "H": 0.606,
-    "D": 0.208,
-    "A": 0.186
+    "H": 0.612,
+    "D": 0.213,
+    "A": 0.175
    },
    "pick": "H",
    "status": "finished",
@@ -98,9 +98,9 @@
    "home": "Chelsea",
    "away": "Leeds United",
    "probs": {
-    "H": 0.555,
-    "D": 0.198,
-    "A": 0.247
+    "H": 0.539,
+    "D": 0.195,
+    "A": 0.266
    },
    "pick": "H",
    "status": "finished",
@@ -115,9 +115,9 @@
    "home": "Coventry City",
    "away": "Crystal Palace",
    "probs": {
-    "H": 0.484,
-    "D": 0.268,
-    "A": 0.248
+    "H": 0.471,
+    "D": 0.271,
+    "A": 0.258
    },
    "pick": "H",
    "status": "finished",
@@ -132,9 +132,9 @@
    "home": "Tottenham Hotspur",
    "away": "Ipswich Town",
    "probs": {
-    "H": 0.613,
+    "H": 0.616,
     "D": 0.22,
-    "A": 0.167
+    "A": 0.164
    },
    "pick": "H",
    "status": "finished",
@@ -149,9 +149,9 @@
    "home": "Newcastle United",
    "away": "Arsenal",
    "probs": {
-    "H": 0.164,
-    "D": 0.214,
-    "A": 0.622
+    "H": 0.155,
+    "D": 0.23,
+    "A": 0.615
    },
    "pick": "A",
    "status": "finished",
@@ -166,9 +166,9 @@
    "home": "Alavés",
    "away": "Deportivo",
    "probs": {
-    "H": 0.405,
-    "D": 0.287,
-    "A": 0.308
+    "H": 0.398,
+    "D": 0.293,
+    "A": 0.309
    },
    "pick": "H",
    "status": "finished",
@@ -183,9 +183,9 @@
    "home": "Rayo Vallecano",
    "away": "Valencia",
    "probs": {
-    "H": 0.542,
-    "D": 0.255,
-    "A": 0.203
+    "H": 0.511,
+    "D": 0.236,
+    "A": 0.253
    },
    "pick": "H",
    "status": "finished",
@@ -200,8 +200,8 @@
    "home": "Sevilla",
    "away": "Real Betis",
    "probs": {
-    "H": 0.218,
-    "D": 0.251,
+    "H": 0.209,
+    "D": 0.26,
     "A": 0.531
    },
    "pick": "A",
@@ -217,9 +217,9 @@
    "home": "Real Madrid",
    "away": "Celta Vigo",
    "probs": {
-    "H": 0.732,
-    "D": 0.156,
-    "A": 0.112
+    "H": 0.773,
+    "D": 0.141,
+    "A": 0.085
    },
    "pick": "H",
    "status": "finished",
@@ -234,9 +234,9 @@
    "home": "Hull City",
    "away": "Brighton & Hove Albion",
    "probs": {
-    "H": 0.171,
-    "D": 0.214,
-    "A": 0.615
+    "H": 0.162,
+    "D": 0.236,
+    "A": 0.602
    },
    "pick": "A",
    "status": "finished",
@@ -251,9 +251,9 @@
    "home": "Liverpool",
    "away": "Manchester United",
    "probs": {
-    "H": 0.516,
-    "D": 0.267,
-    "A": 0.217
+    "H": 0.515,
+    "D": 0.261,
+    "A": 0.224
    },
    "pick": "H",
    "status": "finished",
@@ -268,9 +268,9 @@
    "home": "Barcelona",
    "away": "Villarreal",
    "probs": {
-    "H": 0.683,
-    "D": 0.187,
-    "A": 0.129
+    "H": 0.711,
+    "D": 0.182,
+    "A": 0.108
    },
    "pick": "H",
    "status": "finished",
@@ -285,9 +285,9 @@
    "home": "Racing Santander",
    "away": "Real Sociedad",
    "probs": {
-    "H": 0.304,
-    "D": 0.291,
-    "A": 0.405
+    "H": 0.301,
+    "D": 0.305,
+    "A": 0.394
    },
    "pick": "A",
    "status": "finished",
@@ -302,9 +302,9 @@
    "home": "Osasuna",
    "away": "Málaga",
    "probs": {
-    "H": 0.444,
-    "D": 0.297,
-    "A": 0.259
+    "H": 0.437,
+    "D": 0.298,
+    "A": 0.265
    },
    "pick": "H",
    "status": "finished",
@@ -319,9 +319,9 @@
    "home": "Getafe",
    "away": "Atlético Madrid",
    "probs": {
-    "H": 0.175,
-    "D": 0.224,
-    "A": 0.601
+    "H": 0.152,
+    "D": 0.239,
+    "A": 0.608
    },
    "pick": "A",
    "status": "finished",
@@ -336,9 +336,9 @@
    "home": "Brentford",
    "away": "Everton",
    "probs": {
-    "H": 0.44,
-    "D": 0.265,
-    "A": 0.295
+    "H": 0.452,
+    "D": 0.262,
+    "A": 0.286
    },
    "pick": "H",
    "status": "finished",
@@ -353,9 +353,9 @@
    "home": "Levante",
    "away": "Elche",
    "probs": {
-    "H": 0.502,
-    "D": 0.272,
-    "A": 0.226
+    "H": 0.489,
+    "D": 0.268,
+    "A": 0.243
    },
    "pick": "H",
    "status": "finished",
@@ -370,9 +370,9 @@
    "home": "Nottingham Forest",
    "away": "Chelsea",
    "probs": {
-    "H": 0.441,
-    "D": 0.254,
-    "A": 0.305
+    "H": 0.438,
+    "D": 0.251,
+    "A": 0.311
    },
    "pick": "H",
    "status": "finished",
@@ -387,9 +387,9 @@
    "home": "Levante",
    "away": "Racing Santander",
    "probs": {
-    "H": 0.505,
-    "D": 0.241,
-    "A": 0.254
+    "H": 0.49,
+    "D": 0.251,
+    "A": 0.26
    },
    "pick": "H",
    "status": "finished",
@@ -404,9 +404,9 @@
    "home": "Leeds United",
    "away": "Coventry City",
    "probs": {
-    "H": 0.594,
-    "D": 0.227,
-    "A": 0.178
+    "H": 0.6,
+    "D": 0.225,
+    "A": 0.175
    },
    "pick": "H",
    "status": "finished",
@@ -421,9 +421,9 @@
    "home": "Manchester United",
    "away": "Brentford",
    "probs": {
-    "H": 0.374,
-    "D": 0.313,
-    "A": 0.312
+    "H": 0.375,
+    "D": 0.278,
+    "A": 0.347
    },
    "pick": "H",
    "status": "finished",
@@ -438,9 +438,9 @@
    "home": "Ipswich Town",
    "away": "Aston Villa",
    "probs": {
-    "H": 0.22,
-    "D": 0.222,
-    "A": 0.558
+    "H": 0.214,
+    "D": 0.233,
+    "A": 0.553
    },
    "pick": "A",
    "status": "finished",
@@ -455,9 +455,9 @@
    "home": "Real Betis",
    "away": "Rayo Vallecano",
    "probs": {
-    "H": 0.581,
-    "D": 0.236,
-    "A": 0.183
+    "H": 0.644,
+    "D": 0.206,
+    "A": 0.15
    },
    "pick": "H",
    "status": "finished",
@@ -472,9 +472,9 @@
    "home": "Málaga",
    "away": "Athletic Club",
    "probs": {
-    "H": 0.254,
-    "D": 0.331,
-    "A": 0.414
+    "H": 0.237,
+    "D": 0.327,
+    "A": 0.436
    },
    "pick": "A",
    "status": "finished",
@@ -489,9 +489,9 @@
    "home": "Elche",
    "away": "Atlético Madrid",
    "probs": {
-    "H": 0.191,
-    "D": 0.26,
-    "A": 0.548
+    "H": 0.172,
+    "D": 0.249,
+    "A": 0.58
    },
    "pick": "A",
    "status": "finished",
@@ -506,9 +506,9 @@
    "home": "Real Madrid",
    "away": "Alavés",
    "probs": {
-    "H": 0.704,
-    "D": 0.172,
-    "A": 0.124
+    "H": 0.739,
+    "D": 0.16,
+    "A": 0.101
    },
    "pick": "H",
    "status": "finished",
@@ -523,9 +523,9 @@
    "home": "Everton",
    "away": "Liverpool",
    "probs": {
-    "H": 0.174,
-    "D": 0.19,
-    "A": 0.637
+    "H": 0.177,
+    "D": 0.204,
+    "A": 0.62
    },
    "pick": "A",
    "status": "finished",
@@ -540,9 +540,9 @@
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
    "probs": {
-    "H": 0.584,
-    "D": 0.232,
-    "A": 0.184
+    "H": 0.594,
+    "D": 0.227,
+    "A": 0.179
    },
    "pick": "H",
    "status": "finished",
@@ -557,9 +557,9 @@
    "home": "Crystal Palace",
    "away": "Hull City",
    "probs": {
-    "H": 0.352,
-    "D": 0.283,
-    "A": 0.365
+    "H": 0.338,
+    "D": 0.286,
+    "A": 0.375
    },
    "pick": "A",
    "status": "finished",
@@ -574,9 +574,9 @@
    "home": "Fulham",
    "away": "AFC Bournemouth",
    "probs": {
-    "H": 0.228,
+    "H": 0.224,
     "D": 0.244,
-    "A": 0.528
+    "A": 0.532
    },
    "pick": "A",
    "status": "finished",
@@ -591,9 +591,9 @@
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "probs": {
-    "H": 0.344,
-    "D": 0.219,
-    "A": 0.437
+    "H": 0.359,
+    "D": 0.224,
+    "A": 0.418
    },
    "pick": "A",
    "status": "finished",
@@ -608,9 +608,9 @@
    "home": "Arsenal",
    "away": "Manchester City",
    "probs": {
-    "H": 0.527,
-    "D": 0.221,
-    "A": 0.252
+    "H": 0.478,
+    "D": 0.259,
+    "A": 0.262
    },
    "pick": "H",
    "status": "finished",
@@ -625,9 +625,9 @@
    "home": "Valencia",
    "away": "Osasuna",
    "probs": {
-    "H": 0.53,
-    "D": 0.268,
-    "A": 0.201
+    "H": 0.529,
+    "D": 0.258,
+    "A": 0.213
    },
    "pick": "H",
    "status": "finished",
@@ -642,9 +642,9 @@
    "home": "Deportivo",
    "away": "Barcelona",
    "probs": {
-    "H": 0.164,
-    "D": 0.219,
-    "A": 0.617
+    "H": 0.147,
+    "D": 0.203,
+    "A": 0.65
    },
    "pick": "A",
    "status": "finished",
@@ -659,9 +659,9 @@
    "home": "Celta Vigo",
    "away": "Villarreal",
    "probs": {
-    "H": 0.266,
-    "D": 0.224,
-    "A": 0.51
+    "H": 0.251,
+    "D": 0.23,
+    "A": 0.519
    },
    "pick": "A",
    "status": "finished",
@@ -676,9 +676,9 @@
    "home": "Real Sociedad",
    "away": "Sevilla",
    "probs": {
-    "H": 0.515,
-    "D": 0.262,
-    "A": 0.223
+    "H": 0.516,
+    "D": 0.258,
+    "A": 0.226
    },
    "pick": "H",
    "status": "finished",
@@ -693,9 +693,9 @@
    "home": "Espanyol",
    "away": "Getafe",
    "probs": {
-    "H": 0.53,
-    "D": 0.282,
-    "A": 0.188
+    "H": 0.514,
+    "D": 0.28,
+    "A": 0.206
    },
    "pick": "H",
    "status": "finished",
@@ -710,8 +710,8 @@
    "home": "Coventry City",
    "away": "Ipswich Town",
    "probs": {
-    "H": 0.56,
-    "D": 0.251,
+    "H": 0.561,
+    "D": 0.25,
     "A": 0.189
    },
    "pick": "H",
@@ -727,9 +727,9 @@
    "home": "Chelsea",
    "away": "Crystal Palace",
    "probs": {
-    "H": 0.571,
-    "D": 0.249,
-    "A": 0.18
+    "H": 0.573,
+    "D": 0.258,
+    "A": 0.169
    },
    "pick": "H",
    "status": "finished",
@@ -744,9 +744,9 @@
    "home": "Hull City",
    "away": "Nottingham Forest",
    "probs": {
-    "H": 0.505,
-    "D": 0.238,
-    "A": 0.258
+    "H": 0.499,
+    "D": 0.233,
+    "A": 0.268
    },
    "pick": "H",
    "status": "finished",
@@ -761,9 +761,9 @@
    "home": "Liverpool",
    "away": "Sunderland",
    "probs": {
-    "H": 0.69,
-    "D": 0.17,
-    "A": 0.14
+    "H": 0.72,
+    "D": 0.158,
+    "A": 0.122
    },
    "pick": "H",
    "status": "finished",
@@ -778,9 +778,9 @@
    "home": "Manchester City",
    "away": "Leeds United",
    "probs": {
-    "H": 0.625,
-    "D": 0.193,
-    "A": 0.182
+    "H": 0.608,
+    "D": 0.205,
+    "A": 0.187
    },
    "pick": "H",
    "status": "finished",
@@ -795,9 +795,9 @@
    "home": "Aston Villa",
    "away": "Everton",
    "probs": {
-    "H": 0.603,
-    "D": 0.216,
-    "A": 0.182
+    "H": 0.615,
+    "D": 0.214,
+    "A": 0.171
    },
    "pick": "H",
    "status": "finished",
@@ -812,9 +812,9 @@
    "home": "AFC Bournemouth",
    "away": "Brighton & Hove Albion",
    "probs": {
-    "H": 0.459,
-    "D": 0.253,
-    "A": 0.289
+    "H": 0.43,
+    "D": 0.27,
+    "A": 0.3
    },
    "pick": "H",
    "status": "finished",
@@ -829,9 +829,9 @@
    "home": "Brentford",
    "away": "Arsenal",
    "probs": {
-    "H": 0.241,
-    "D": 0.2,
-    "A": 0.559
+    "H": 0.263,
+    "D": 0.211,
+    "A": 0.526
    },
    "pick": "A",
    "status": "finished",
@@ -846,9 +846,9 @@
    "home": "Newcastle United",
    "away": "Manchester United",
    "probs": {
-    "H": 0.439,
-    "D": 0.314,
-    "A": 0.247
+    "H": 0.456,
+    "D": 0.28,
+    "A": 0.265
    },
    "pick": "H",
    "status": "finished",
@@ -863,9 +863,9 @@
    "home": "Real Sociedad",
    "away": "Real Madrid",
    "probs": {
-    "H": 0.188,
-    "D": 0.212,
-    "A": 0.6
+    "H": 0.178,
+    "D": 0.213,
+    "A": 0.609
    },
    "pick": "A",
    "status": "finished",
@@ -880,9 +880,9 @@
    "home": "Barcelona",
    "away": "Atlético Madrid",
    "probs": {
-    "H": 0.662,
-    "D": 0.194,
-    "A": 0.144
+    "H": 0.691,
+    "D": 0.179,
+    "A": 0.13
    },
    "pick": "H",
    "status": "finished",
@@ -897,9 +897,9 @@
    "home": "Tottenham Hotspur",
    "away": "Fulham",
    "probs": {
-    "H": 0.53,
-    "D": 0.187,
-    "A": 0.283
+    "H": 0.546,
+    "D": 0.174,
+    "A": 0.281
    },
    "pick": "H",
    "status": "finished",
@@ -914,9 +914,9 @@
    "home": "Alavés",
    "away": "Espanyol",
    "probs": {
-    "H": 0.531,
-    "D": 0.26,
-    "A": 0.209
+    "H": 0.519,
+    "D": 0.265,
+    "A": 0.217
    },
    "pick": "H",
    "status": "finished",
@@ -931,9 +931,9 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "probs": {
-    "H": 0.248,
-    "D": 0.262,
-    "A": 0.49
+    "H": 0.249,
+    "D": 0.271,
+    "A": 0.48
    },
    "pick": "A",
    "status": "finished",
@@ -948,9 +948,9 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "probs": {
-    "H": 0.675,
-    "D": 0.193,
-    "A": 0.131
+    "H": 0.706,
+    "D": 0.178,
+    "A": 0.116
    },
    "pick": "H",
    "status": "finished",
@@ -965,9 +965,9 @@
    "home": "AFC Bournemouth",
    "away": "Hull City",
    "probs": {
-    "H": 0.561,
-    "D": 0.244,
-    "A": 0.195
+    "H": 0.58,
+    "D": 0.232,
+    "A": 0.188
    },
    "pick": "H",
    "status": "finished",
@@ -982,9 +982,9 @@
    "home": "Leeds United",
    "away": "Ipswich Town",
    "probs": {
-    "H": 0.682,
-    "D": 0.185,
-    "A": 0.133
+    "H": 0.703,
+    "D": 0.183,
+    "A": 0.114
    },
    "pick": "H",
    "status": "finished",
@@ -999,9 +999,9 @@
    "home": "Manchester United",
    "away": "Coventry City",
    "probs": {
-    "H": 0.519,
-    "D": 0.267,
-    "A": 0.213
+    "H": 0.522,
+    "D": 0.265,
+    "A": 0.214
    },
    "pick": "H",
    "status": "finished",
@@ -1016,9 +1016,9 @@
    "home": "Nottingham Forest",
    "away": "Brighton & Hove Albion",
    "probs": {
-    "H": 0.262,
-    "D": 0.258,
-    "A": 0.48
+    "H": 0.288,
+    "D": 0.267,
+    "A": 0.445
    },
    "pick": "A",
    "status": "finished",
@@ -1033,9 +1033,9 @@
    "home": "Brentford",
    "away": "Manchester City",
    "probs": {
-    "H": 0.257,
-    "D": 0.218,
-    "A": 0.524
+    "H": 0.29,
+    "D": 0.226,
+    "A": 0.483
    },
    "pick": "A",
    "status": "finished",
@@ -1050,9 +1050,9 @@
    "home": "Racing Santander",
    "away": "Deportivo",
    "probs": {
-    "H": 0.568,
-    "D": 0.197,
-    "A": 0.235
+    "H": 0.566,
+    "D": 0.19,
+    "A": 0.244
    },
    "pick": "H",
    "status": "finished",
@@ -1067,9 +1067,9 @@
    "home": "Rayo Vallecano",
    "away": "Levante",
    "probs": {
-    "H": 0.631,
-    "D": 0.191,
-    "A": 0.178
+    "H": 0.573,
+    "D": 0.195,
+    "A": 0.232
    },
    "pick": "H",
    "status": "finished",
@@ -1084,9 +1084,9 @@
    "home": "Villarreal",
    "away": "Real Sociedad",
    "probs": {
-    "H": 0.547,
-    "D": 0.256,
-    "A": 0.197
+    "H": 0.529,
+    "D": 0.269,
+    "A": 0.202
    },
    "pick": "H",
    "status": "finished",
@@ -1101,9 +1101,9 @@
    "home": "Barcelona",
    "away": "Celta Vigo",
    "probs": {
-    "H": 0.735,
-    "D": 0.16,
-    "A": 0.105
+    "H": 0.775,
+    "D": 0.155,
+    "A": 0.07
    },
    "pick": "H",
    "status": "finished",
@@ -1118,9 +1118,9 @@
    "home": "Everton",
    "away": "Fulham",
    "probs": {
-    "H": 0.481,
+    "H": 0.475,
     "D": 0.271,
-    "A": 0.248
+    "A": 0.254
    },
    "pick": "H",
    "status": "finished",
@@ -1135,8 +1135,8 @@
    "home": "Newcastle United",
    "away": "Sunderland",
    "probs": {
-    "H": 0.602,
-    "D": 0.22,
+    "H": 0.599,
+    "D": 0.223,
     "A": 0.178
    },
    "pick": "H",
@@ -1152,9 +1152,9 @@
    "home": "Tottenham Hotspur",
    "away": "Arsenal",
    "probs": {
-    "H": 0.251,
-    "D": 0.196,
-    "A": 0.553
+    "H": 0.291,
+    "D": 0.192,
+    "A": 0.517
    },
    "pick": "A",
    "status": "finished",
@@ -1169,9 +1169,9 @@
    "home": "Osasuna",
    "away": "Elche",
    "probs": {
-    "H": 0.447,
-    "D": 0.256,
-    "A": 0.297
+    "H": 0.438,
+    "D": 0.253,
+    "A": 0.309
    },
    "pick": "H",
    "status": "finished",
@@ -1186,9 +1186,9 @@
    "home": "Athletic Club",
    "away": "Real Madrid",
    "probs": {
-    "H": 0.175,
-    "D": 0.2,
-    "A": 0.624
+    "H": 0.169,
+    "D": 0.217,
+    "A": 0.614
    },
    "pick": "A",
    "status": "finished",
@@ -1203,9 +1203,9 @@
    "home": "Getafe",
    "away": "Valencia",
    "probs": {
-    "H": 0.373,
-    "D": 0.298,
-    "A": 0.329
+    "H": 0.367,
+    "D": 0.297,
+    "A": 0.336
    },
    "pick": "H",
    "status": "finished",
@@ -1220,9 +1220,9 @@
    "home": "Atlético Madrid",
    "away": "Real Betis",
    "probs": {
-    "H": 0.571,
-    "D": 0.242,
-    "A": 0.187
+    "H": 0.577,
+    "D": 0.241,
+    "A": 0.182
    },
    "pick": "H",
    "status": "finished",
@@ -1237,9 +1237,9 @@
    "home": "Sevilla",
    "away": "Málaga",
    "probs": {
-    "H": 0.637,
-    "D": 0.21,
-    "A": 0.154
+    "H": 0.644,
+    "D": 0.215,
+    "A": 0.141
    },
    "pick": "H",
    "status": "finished",
@@ -1252,11 +1252,11 @@
    "competition": "CL",
    "date": "2026-12-08",
    "home": "Viking FK",
-   "away": "Feyenoord Rotterdam",
+   "away": "Feyenoord",
    "probs": {
-    "H": 0.367,
-    "D": 0.299,
-    "A": 0.334
+    "H": 0.381,
+    "D": 0.285,
+    "A": 0.333
    },
    "pick": "H",
    "status": "finished",
@@ -1271,9 +1271,9 @@
    "home": "Villarreal",
    "away": "Sabah FK",
    "probs": {
-    "H": 0.447,
-    "D": 0.267,
-    "A": 0.286
+    "H": 0.418,
+    "D": 0.258,
+    "A": 0.324
    },
    "pick": "H",
    "status": "finished",
@@ -1285,12 +1285,12 @@
    "id": "CL-2026-12-08-aek-galatasaray",
    "competition": "CL",
    "date": "2026-12-08",
-   "home": "AEK Athens",
+   "home": "AEK",
    "away": "Galatasaray",
    "probs": {
-    "H": 0.502,
-    "D": 0.239,
-    "A": 0.26
+    "H": 0.461,
+    "D": 0.241,
+    "A": 0.298
    },
    "pick": "H",
    "status": "finished",
@@ -1302,12 +1302,12 @@
    "id": "CL-2026-12-08-roma-sporting",
    "competition": "CL",
    "date": "2026-12-08",
-   "home": "AS Roma",
+   "home": "Roma",
    "away": "Sporting CP",
    "probs": {
-    "H": 0.548,
-    "D": 0.232,
-    "A": 0.22
+    "H": 0.49,
+    "D": 0.237,
+    "A": 0.273
    },
    "pick": "H",
    "status": "finished",
@@ -1320,11 +1320,11 @@
    "competition": "CL",
    "date": "2026-12-08",
    "home": "Aston Villa",
-   "away": "Paris Saint-Germain",
+   "away": "Paris SG",
    "probs": {
-    "H": 0.173,
-    "D": 0.219,
-    "A": 0.608
+    "H": 0.172,
+    "D": 0.235,
+    "A": 0.593
    },
    "pick": "A",
    "status": "finished",
@@ -1339,9 +1339,9 @@
    "home": "Barcelona",
    "away": "Manchester City",
    "probs": {
-    "H": 0.651,
-    "D": 0.179,
-    "A": 0.17
+    "H": 0.644,
+    "D": 0.177,
+    "A": 0.179
    },
    "pick": "H",
    "status": "finished",
@@ -1356,9 +1356,9 @@
    "home": "Bayern Munich",
    "away": "Slavia Prague",
    "probs": {
-    "H": 0.455,
-    "D": 0.269,
-    "A": 0.276
+    "H": 0.424,
+    "D": 0.261,
+    "A": 0.316
    },
    "pick": "H",
    "status": "finished",
@@ -1373,11 +1373,11 @@
    "home": "Manchester United",
    "away": "RB Leipzig",
    "probs": {
-    "H": 0.264,
-    "D": 0.389,
-    "A": 0.347
+    "H": 0.267,
+    "D": 0.344,
+    "A": 0.389
    },
-   "pick": "D",
+   "pick": "A",
    "status": "finished",
    "score": "1-1",
    "actual": "D",
@@ -1390,9 +1390,9 @@
    "home": "Napoli",
    "away": "Club Brugge",
    "probs": {
-    "H": 0.211,
-    "D": 0.214,
-    "A": 0.576
+    "H": 0.193,
+    "D": 0.226,
+    "A": 0.581
    },
    "pick": "A",
    "status": "finished",
@@ -1407,19 +1407,15 @@
    "home": "Rayo Vallecano",
    "away": "Athletic Club",
    "probs": {
-    "H": 0.462,
-    "D": 0.273,
-    "A": 0.265
+    "H": 0.406,
+    "D": 0.302,
+    "A": 0.292
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Shot threat (+1%): Rayo Vallecano are putting more shots on target",
-    "Fatigue (-1%): Athletic Club have had 3 days' rest"
-   ]
+   "status": "finished",
+   "score": "0-5",
+   "actual": "A",
+   "low_confidence": false
   },
   {
    "id": "CL-2026-12-09-betis-como",
@@ -1428,20 +1424,15 @@
    "home": "Real Betis",
    "away": "Como",
    "probs": {
-    "H": 0.531,
-    "D": 0.192,
-    "A": 0.277
+    "H": 0.495,
+    "D": 0.187,
+    "A": 0.318
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Shot threat (+13%): Real Betis are putting more shots on target",
-    "Class gap (-4%): Como hold a 56-point Club Elo rating edge",
-    "Fatigue (+3%): Como have had 4 days' rest"
-   ]
+   "status": "finished",
+   "score": "0-0",
+   "actual": "D",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-slovanbratislava-shakhtar",
@@ -1450,18 +1441,15 @@
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk",
    "probs": {
-    "H": 0.388,
-    "D": 0.248,
-    "A": 0.364
+    "H": 0.391,
+    "D": 0.252,
+    "A": 0.358
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Evenly matched: no single factor moves the odds by more than 1%."
-   ]
+   "status": "finished",
+   "score": "0-3",
+   "actual": "A",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-arsenal-realmadrid",
@@ -1470,42 +1458,32 @@
    "home": "Arsenal",
    "away": "Real Madrid",
    "probs": {
-    "H": 0.392,
-    "D": 0.277,
-    "A": 0.331
+    "H": 0.394,
+    "D": 0.26,
+    "A": 0.346
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Road form (-4%): Real Madrid are taking 2.6 points a game away from home recently",
-    "Goal difference (-2%): Real Madrid are winning games by more over the last 5",
-    "Shot threat (-1%): Real Madrid are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "2-4",
+   "actual": "A",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-dortmund-inter",
    "competition": "CL",
    "date": "2026-12-09",
-   "home": "Borussia Dortmund",
-   "away": "Internazionale",
+   "home": "Dortmund",
+   "away": "Inter",
    "probs": {
-    "H": 0.347,
-    "D": 0.243,
-    "A": 0.41
+    "H": 0.337,
+    "D": 0.238,
+    "A": 0.425
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Class gap (+13%): Internazionale hold a 95-point Club Elo rating edge",
-    "Shot threat (+4%): Internazionale are putting more shots on target",
-    "Home fortress (+2%): Borussia Dortmund are taking 2.0 points a game at home recently"
-   ]
+   "status": "finished",
+   "score": "2-1",
+   "actual": "H",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-lasklinz-fenerbahce",
@@ -1514,19 +1492,15 @@
    "home": "LASK Linz",
    "away": "Fenerbahce",
    "probs": {
-    "H": 0.38,
-    "D": 0.243,
-    "A": 0.377
+    "H": 0.39,
+    "D": 0.239,
+    "A": 0.371
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Away attack (-1%): Fenerbahce are scoring 2.6 goals a game lately",
-    "Road form (-1%): Fenerbahce are taking 1.6 points a game away from home recently"
-   ]
+   "status": "finished",
+   "score": "2-2",
+   "actual": "D",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-lens-bodoglimt",
@@ -1535,40 +1509,32 @@
    "home": "Lens",
    "away": "Bodo/Glimt",
    "probs": {
-    "H": 0.456,
-    "D": 0.284,
-    "A": 0.26
+    "H": 0.428,
+    "D": 0.269,
+    "A": 0.303
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Evenly matched: no single factor moves the odds by more than 1%."
-   ]
+   "status": "finished",
+   "score": "4-0",
+   "actual": "H",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-liverpool-porto",
    "competition": "CL",
    "date": "2026-12-09",
    "home": "Liverpool",
-   "away": "FC Porto",
+   "away": "Porto",
    "probs": {
-    "H": 0.205,
-    "D": 0.225,
-    "A": 0.57
+    "H": 0.198,
+    "D": 0.23,
+    "A": 0.572
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Class gap (+24%): FC Porto hold a 238-point Club Elo rating edge",
-    "Road form (+6%): FC Porto are taking 2.6 points a game away from home recently",
-    "Shot threat (-2%): Liverpool are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "1-2",
+   "actual": "A",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-psveindhoven-atletico",
@@ -1577,42 +1543,32 @@
    "home": "PSV Eindhoven",
    "away": "Atlético Madrid",
    "probs": {
-    "H": 0.53,
-    "D": 0.298,
-    "A": 0.172
+    "H": 0.59,
+    "D": 0.266,
+    "A": 0.145
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Class gap (+9%): PSV Eindhoven hold a 195-point Club Elo rating edge",
-    "Goal difference (-8%): PSV Eindhoven are winning games by more over the last 5",
-    "Road form (-5%): Atlético Madrid are taking 2.4 points a game away from home recently"
-   ]
+   "status": "finished",
+   "score": "1-1",
+   "actual": "D",
+   "low_confidence": true
   },
   {
    "id": "CL-2026-12-09-stuttgart-lille",
    "competition": "CL",
    "date": "2026-12-09",
-   "home": "VfB Stuttgart",
+   "home": "Stuttgart",
    "away": "Lille",
    "probs": {
-    "H": 0.445,
-    "D": 0.288,
-    "A": 0.267
+    "H": 0.427,
+    "D": 0.292,
+    "A": 0.281
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": true,
-   "storyline": [
-    "Fatigue (+4%): Lille have had 4 days' rest",
-    "Class gap (-3%): Lille hold a 45-point Club Elo rating edge",
-    "Fatigue (+1%): VfB Stuttgart have had 3 days' rest"
-   ]
+   "status": "finished",
+   "score": "0-1",
+   "actual": "A",
+   "low_confidence": true
   },
   {
    "id": "PD-2026-12-11-elche-sevilla",
@@ -1621,20 +1577,15 @@
    "home": "Elche",
    "away": "Sevilla",
    "probs": {
-    "H": 0.326,
-    "D": 0.296,
-    "A": 0.378
+    "H": 0.319,
+    "D": 0.268,
+    "A": 0.413
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+4%): Sevilla hold a 94-point Club Elo rating edge",
-    "Home fortress (-3%): Elche are taking 0.2 points a game at home recently",
-    "Shot threat (+1%): Sevilla are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "0-0",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-12-fulham-brentford",
@@ -1643,20 +1594,15 @@
    "home": "Fulham",
    "away": "Brentford",
    "probs": {
-    "H": 0.257,
-    "D": 0.251,
-    "A": 0.492
+    "H": 0.279,
+    "D": 0.257,
+    "A": 0.463
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+18%): Brentford hold a 125-point Club Elo rating edge",
-    "Shot threat (-2%): Fulham are putting more shots on target",
-    "Away attack (+2%): Brentford are scoring 2.0 goals a game lately"
-   ]
+   "status": "finished",
+   "score": "0-2",
+   "actual": "A",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-12-ipswich-newcastle",
@@ -1665,20 +1611,15 @@
    "home": "Ipswich Town",
    "away": "Newcastle United",
    "probs": {
-    "H": 0.25,
-    "D": 0.211,
-    "A": 0.539
+    "H": 0.251,
+    "D": 0.218,
+    "A": 0.531
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+16%): Newcastle United hold a 202-point Club Elo rating edge",
-    "Shot threat (+2%): Newcastle United are putting more shots on target",
-    "Home attack (+1%): Ipswich Town are scoring 0.8 goals a game lately"
-   ]
+   "status": "finished",
+   "score": "0-3",
+   "actual": "A",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-12-liverpool-leeds",
@@ -1687,20 +1628,15 @@
    "home": "Liverpool",
    "away": "Leeds United",
    "probs": {
-    "H": 0.567,
-    "D": 0.228,
-    "A": 0.205
+    "H": 0.611,
+    "D": 0.21,
+    "A": 0.178
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+8%): Liverpool hold a 75-point Club Elo rating edge",
-    "Shot threat (+5%): Liverpool are putting more shots on target",
-    "Home fortress (-3%): Liverpool are taking 2.2 points a game at home recently"
-   ]
+   "status": "finished",
+   "score": "0-0",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-12-mancity-chelsea",
@@ -1709,20 +1645,15 @@
    "home": "Manchester City",
    "away": "Chelsea",
    "probs": {
-    "H": 0.593,
-    "D": 0.211,
-    "A": 0.195
+    "H": 0.584,
+    "D": 0.212,
+    "A": 0.204
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+17%): Manchester City hold a 195-point Club Elo rating edge",
-    "Shot threat (-4%): Chelsea are putting more shots on target",
-    "Away attack (+1%): Chelsea are scoring 1.6 goals a game lately"
-   ]
+   "status": "finished",
+   "score": "3-3",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-12-levante-alaves",
@@ -1731,20 +1662,15 @@
    "home": "Levante",
    "away": "Alavés",
    "probs": {
-    "H": 0.344,
-    "D": 0.267,
-    "A": 0.389
+    "H": 0.347,
+    "D": 0.269,
+    "A": 0.384
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+8%): Alavés hold a 69-point Club Elo rating edge",
-    "Shot threat (+2%): Alavés are putting more shots on target",
-    "Longer form (+1%): Alavés have collected more points over the last 10"
-   ]
+   "status": "finished",
+   "score": "3-3",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-12-villarreal-vallecano",
@@ -1753,20 +1679,15 @@
    "home": "Villarreal",
    "away": "Rayo Vallecano",
    "probs": {
-    "H": 0.5,
-    "D": 0.282,
-    "A": 0.218
+    "H": 0.569,
+    "D": 0.25,
+    "A": 0.181
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+4%): Villarreal hold a 102-point Club Elo rating edge",
-    "Recent form (-4%): Villarreal average 2.4 points a game over the last 5, Rayo Vallecano 1.5",
-    "Home fortress (-3%): Villarreal are taking 2.0 points a game at home recently"
-   ]
+   "status": "finished",
+   "score": "2-0",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-12-malaga-barcelona",
@@ -1775,20 +1696,15 @@
    "home": "Málaga",
    "away": "Barcelona",
    "probs": {
-    "H": 0.162,
-    "D": 0.374,
-    "A": 0.464
+    "H": 0.151,
+    "D": 0.301,
+    "A": 0.548
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+14%): Barcelona hold a 550-point Club Elo rating edge",
-    "Home fortress (-10%): Málaga are taking 0.2 points a game at home recently",
-    "Longer form (-8%): Barcelona have collected more points over the last 10"
-   ]
+   "status": "finished",
+   "score": "0-6",
+   "actual": "A",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-12-betis-santander",
@@ -1797,20 +1713,15 @@
    "home": "Real Betis",
    "away": "Racing Santander",
    "probs": {
-    "H": 0.669,
-    "D": 0.191,
-    "A": 0.139
+    "H": 0.686,
+    "D": 0.18,
+    "A": 0.134
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+11%): Real Betis hold a 168-point Club Elo rating edge",
-    "Shot threat (+3%): Real Betis are putting more shots on target",
-    "Season rhythm (+2%): Real Betis have the better goal difference over the last 10"
-   ]
+   "status": "finished",
+   "score": "1-1",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-13-arsenal-bournemouth",
@@ -1819,20 +1730,15 @@
    "home": "Arsenal",
    "away": "AFC Bournemouth",
    "probs": {
-    "H": 0.596,
-    "D": 0.205,
-    "A": 0.199
+    "H": 0.521,
+    "D": 0.239,
+    "A": 0.24
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+13%): Arsenal hold a 170-point Club Elo rating edge",
-    "Shot threat (-2%): AFC Bournemouth are putting more shots on target",
-    "Season rhythm (+1%): Arsenal have the better goal difference over the last 10"
-   ]
+   "status": "finished",
+   "score": "4-1",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-13-brighton-everton",
@@ -1841,20 +1747,15 @@
    "home": "Brighton & Hove Albion",
    "away": "Everton",
    "probs": {
-    "H": 0.609,
-    "D": 0.211,
-    "A": 0.18
+    "H": 0.603,
+    "D": 0.213,
+    "A": 0.183
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+7%): Brighton & Hove Albion hold a 112-point Club Elo rating edge",
-    "Home fortress (-3%): Brighton & Hove Albion are taking 2.0 points a game at home recently",
-    "Shot threat (+3%): Brighton & Hove Albion are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "2-1",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-13-sunderland-forest",
@@ -1863,20 +1764,15 @@
    "home": "Sunderland",
    "away": "Nottingham Forest",
    "probs": {
-    "H": 0.317,
-    "D": 0.23,
-    "A": 0.453
+    "H": 0.332,
+    "D": 0.234,
+    "A": 0.435
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+12%): Nottingham Forest hold a 54-point Club Elo rating edge",
-    "Home attack (+2%): Sunderland are scoring 0.6 goals a game lately",
-    "Shot threat (+1%): Nottingham Forest are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "2-2",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-13-coventry-astonvilla",
@@ -1885,20 +1781,15 @@
    "home": "Coventry City",
    "away": "Aston Villa",
    "probs": {
-    "H": 0.232,
-    "D": 0.208,
-    "A": 0.56
+    "H": 0.227,
+    "D": 0.214,
+    "A": 0.559
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+24%): Aston Villa hold a 160-point Club Elo rating edge",
-    "Shot threat (+3%): Aston Villa are putting more shots on target",
-    "Season rhythm (+1%): Aston Villa have the better goal difference over the last 10"
-   ]
+   "status": "finished",
+   "score": "0-6",
+   "actual": "A",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-13-crystalpalace-manunited",
@@ -1907,20 +1798,15 @@
    "home": "Crystal Palace",
    "away": "Manchester United",
    "probs": {
-    "H": 0.262,
-    "D": 0.243,
-    "A": 0.495
+    "H": 0.28,
+    "D": 0.246,
+    "A": 0.474
    },
    "pick": "A",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+21%): Manchester United hold a 136-point Club Elo rating edge",
-    "Road form (+2%): Manchester United are taking 0.4 points a game away from home recently",
-    "Shot threat (+1%): Manchester United are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "2-1",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-13-atletico-valencia",
@@ -1929,20 +1815,15 @@
    "home": "Atlético Madrid",
    "away": "Valencia",
    "probs": {
-    "H": 0.602,
-    "D": 0.237,
-    "A": 0.161
+    "H": 0.639,
+    "D": 0.208,
+    "A": 0.153
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+12%): Atlético Madrid hold a 158-point Club Elo rating edge",
-    "Shot threat (+6%): Atlético Madrid are putting more shots on target",
-    "Home defence (-6%): Atlético Madrid are conceding 2.5 goals a game lately"
-   ]
+   "status": "finished",
+   "score": "2-2",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-13-deportivo-bilbao",
@@ -1951,20 +1832,15 @@
    "home": "Deportivo",
    "away": "Athletic Club",
    "probs": {
-    "H": 0.395,
-    "D": 0.295,
-    "A": 0.311
+    "H": 0.302,
+    "D": 0.262,
+    "A": 0.437
    },
-   "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (-5%): Athletic Club hold a 32-point Club Elo rating edge",
-    "Fatigue (+3%): Athletic Club have had 4 days' rest",
-    "Home defence (-3%): Deportivo are conceding 2.0 goals a game lately"
-   ]
+   "pick": "A",
+   "status": "finished",
+   "score": "1-1",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-13-sociedad-getafe",
@@ -1973,20 +1849,15 @@
    "home": "Real Sociedad",
    "away": "Getafe",
    "probs": {
-    "H": 0.567,
-    "D": 0.241,
+    "H": 0.551,
+    "D": 0.257,
     "A": 0.192
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Shot threat (+9%): Real Sociedad are putting more shots on target",
-    "Class gap (+4%): Real Sociedad hold a 52-point Club Elo rating edge",
-    "Home defence (-4%): Real Sociedad are conceding 2.8 goals a game lately"
-   ]
+   "status": "finished",
+   "score": "2-0",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-13-realmadrid-osasuna",
@@ -1995,19 +1866,15 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "probs": {
-    "H": 0.734,
-    "D": 0.146,
-    "A": 0.12
+    "H": 0.768,
+    "D": 0.13,
+    "A": 0.102
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+14%): Real Madrid hold a 346-point Club Elo rating edge",
-    "Shot threat (+4%): Real Madrid are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "5-0",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-14-hull-tottenham",
@@ -2017,19 +1884,14 @@
    "away": "Tottenham Hotspur",
    "probs": {
     "H": 0.475,
-    "D": 0.255,
+    "D": 0.254,
     "A": 0.271
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Class gap (+4%): Hull City hold a 47-point Club Elo rating edge",
-    "Recent form (-3%): Hull City average 2.0 points a game over the last 5, Tottenham Hotspur 1.6",
-    "Shot threat (+2%): Tottenham Hotspur are putting more shots on target"
-   ]
+   "status": "finished",
+   "score": "2-0",
+   "actual": "H",
+   "low_confidence": false
   },
   {
    "id": "PD-2026-12-14-espanyol-celta",
@@ -2038,19 +1900,15 @@
    "home": "Espanyol",
    "away": "Celta Vigo",
    "probs": {
-    "H": 0.451,
-    "D": 0.27,
-    "A": 0.279
+    "H": 0.43,
+    "D": 0.28,
+    "A": 0.29
    },
    "pick": "H",
-   "status": "upcoming",
-   "score": null,
-   "actual": null,
-   "low_confidence": false,
-   "storyline": [
-    "Recent form (-3%): Espanyol average 1.8 points a game over the last 5, Celta Vigo 0.2",
-    "Goal difference (+1%): Espanyol are winning games by more over the last 5"
-   ]
+   "status": "finished",
+   "score": "1-1",
+   "actual": "D",
+   "low_confidence": false
   },
   {
    "id": "PL-2026-12-19-brentford-newcastle",
@@ -2059,9 +1917,9 @@
    "home": "Brentford",
    "away": "Newcastle United",
    "probs": {
-    "H": 0.619,
-    "D": 0.213,
-    "A": 0.168
+    "H": 0.637,
+    "D": 0.204,
+    "A": 0.159
    },
    "pick": "H",
    "status": "upcoming",
@@ -2069,8 +1927,8 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+7%): Brentford hold a 103-point Club Elo rating edge",
-    "Shot threat (+6%): Brentford are putting more shots on target",
+    "Class gap (+12%): Brentford hold a 104-point Club Elo rating edge",
+    "Shot threat (+5%): Brentford are putting more shots on target",
     "Season rhythm (+2%): Brentford have the better goal difference over the last 10"
    ]
   },
@@ -2081,9 +1939,9 @@
    "home": "AFC Bournemouth",
    "away": "Coventry City",
    "probs": {
-    "H": 0.656,
-    "D": 0.192,
-    "A": 0.152
+    "H": 0.694,
+    "D": 0.173,
+    "A": 0.133
    },
    "pick": "H",
    "status": "upcoming",
@@ -2091,9 +1949,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+17%): AFC Bournemouth hold a 187-point Club Elo rating edge",
-    "Season rhythm (+2%): AFC Bournemouth have the better goal difference over the last 10",
-    "Recent form (-2%): AFC Bournemouth average 1.8 points a game over the last 5, Coventry City 1.5"
+    "Class gap (+18%): AFC Bournemouth hold a 194-point Club Elo rating edge",
+    "Shot threat (+3%): AFC Bournemouth are putting more shots on target",
+    "Season rhythm (+2%): AFC Bournemouth have the better goal difference over the last 10"
    ]
   },
   {
@@ -2103,9 +1961,9 @@
    "home": "Leeds United",
    "away": "Fulham",
    "probs": {
-    "H": 0.552,
-    "D": 0.218,
-    "A": 0.231
+    "H": 0.491,
+    "D": 0.254,
+    "A": 0.255
    },
    "pick": "H",
    "status": "upcoming",
@@ -2113,9 +1971,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+8%): Leeds United hold a 67-point Club Elo rating edge",
-    "Shot threat (+5%): Leeds United are putting more shots on target",
-    "Home fortress (-4%): Leeds United are taking 2.2 points a game at home recently"
+    "Class gap (+7%): Leeds United hold a 88-point Club Elo rating edge",
+    "Recent form (-4%): Leeds United average 2.0 points a game over the last 5, Fulham 0.6",
+    "Shot threat (-3%): Fulham are putting more shots on target"
    ]
   },
   {
@@ -2125,9 +1983,9 @@
    "home": "Manchester City",
    "away": "Hull City",
    "probs": {
-    "H": 0.638,
-    "D": 0.193,
-    "A": 0.17
+    "H": 0.603,
+    "D": 0.205,
+    "A": 0.192
    },
    "pick": "H",
    "status": "upcoming",
@@ -2135,9 +1993,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+21%): Manchester City hold a 194-point Club Elo rating edge",
-    "Shot threat (+1%): Hull City are putting more shots on target",
-    "Fatigue (+1%): Hull City have had 5 days' rest"
+    "Class gap (+16%): Manchester City hold a 174-point Club Elo rating edge",
+    "Fatigue (+1%): Hull City have had 5 days' rest",
+    "Away defence (-1%): Hull City are conceding 0.6 goals a game lately"
    ]
   },
   {
@@ -2147,9 +2005,9 @@
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "probs": {
-    "H": 0.554,
-    "D": 0.214,
-    "A": 0.232
+    "H": 0.575,
+    "D": 0.217,
+    "A": 0.208
    },
    "pick": "H",
    "status": "upcoming",
@@ -2157,9 +2015,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+14%): Liverpool hold a 141-point Club Elo rating edge",
-    "Shot threat (-2%): Tottenham Hotspur are putting more shots on target",
-    "Home fortress (-2%): Liverpool are taking 2.0 points a game at home recently"
+    "Class gap (+12%): Liverpool hold a 144-point Club Elo rating edge",
+    "Shot threat (+1%): Tottenham Hotspur are putting more shots on target",
+    "Fatigue (+1%): Tottenham Hotspur have had 5 days' rest"
    ]
   },
   {
@@ -2169,9 +2027,9 @@
    "home": "Sevilla",
    "away": "Racing Santander",
    "probs": {
-    "H": 0.509,
-    "D": 0.246,
-    "A": 0.245
+    "H": 0.498,
+    "D": 0.237,
+    "A": 0.265
    },
    "pick": "H",
    "status": "upcoming",
@@ -2179,7 +2037,7 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+3%): Sevilla hold a 42-point Club Elo rating edge",
+    "Class gap (+3%): Sevilla hold a 36-point Club Elo rating edge",
     "Shot threat (-2%): Racing Santander are putting more shots on target",
     "Season rhythm (+2%): Sevilla have the better goal difference over the last 10"
    ]
@@ -2191,9 +2049,9 @@
    "home": "Valencia",
    "away": "Espanyol",
    "probs": {
-    "H": 0.484,
-    "D": 0.29,
-    "A": 0.225
+    "H": 0.519,
+    "D": 0.26,
+    "A": 0.221
    },
    "pick": "H",
    "status": "upcoming",
@@ -2201,9 +2059,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+3%): Valencia hold a 61-point Club Elo rating edge",
-    "Recent form (-3%): Valencia average 1.8 points a game over the last 5, Espanyol 1.5",
-    "Shot threat (-1%): Espanyol are putting more shots on target"
+    "Class gap (+6%): Valencia hold a 67-point Club Elo rating edge",
+    "Shot threat (-2%): Espanyol are putting more shots on target",
+    "Season rhythm (+1%): Valencia have the better goal difference over the last 10"
    ]
   },
   {
@@ -2213,9 +2071,9 @@
    "home": "Osasuna",
    "away": "Villarreal",
    "probs": {
-    "H": 0.249,
-    "D": 0.247,
-    "A": 0.504
+    "H": 0.208,
+    "D": 0.249,
+    "A": 0.543
    },
    "pick": "A",
    "status": "upcoming",
@@ -2223,9 +2081,9 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+22%): Villarreal hold a 174-point Club Elo rating edge",
-    "Shot threat (-2%): Osasuna are putting more shots on target",
-    "Home fortress (+1%): Osasuna are taking 2.2 points a game at home recently"
+    "Class gap (+21%): Villarreal hold a 187-point Club Elo rating edge",
+    "Shot threat (+3%): Villarreal are putting more shots on target",
+    "Season rhythm (+1%): Villarreal have the better goal difference over the last 10"
    ]
   },
   {
@@ -2235,9 +2093,9 @@
    "home": "Barcelona",
    "away": "Real Sociedad",
    "probs": {
-    "H": 0.695,
-    "D": 0.183,
-    "A": 0.122
+    "H": 0.755,
+    "D": 0.169,
+    "A": 0.077
    },
    "pick": "H",
    "status": "upcoming",
@@ -2245,9 +2103,251 @@
    "actual": null,
    "low_confidence": false,
    "storyline": [
-    "Class gap (+14%): Barcelona hold a 426-point Club Elo rating edge",
-    "Goal difference (-4%): Barcelona are winning games by more over the last 5",
-    "Shot threat (+2%): Barcelona are putting more shots on target"
+    "Class gap (+17%): Barcelona hold a 415-point Club Elo rating edge",
+    "Shot threat (+6%): Barcelona are putting more shots on target",
+    "Goal difference (-4%): Barcelona are winning games by more over the last 5"
+   ]
+  },
+  {
+   "id": "PL-2026-12-20-brighton-ipswich",
+   "competition": "PL",
+   "date": "2026-12-20",
+   "home": "Brighton & Hove Albion",
+   "away": "Ipswich Town",
+   "probs": {
+    "H": 0.727,
+    "D": 0.154,
+    "A": 0.119
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+16%): Brighton & Hove Albion hold a 325-point Club Elo rating edge",
+    "Shot threat (+7%): Brighton & Hove Albion are putting more shots on target",
+    "Season rhythm (+2%): Brighton & Hove Albion have the better goal difference over the last 10"
+   ]
+  },
+  {
+   "id": "PL-2026-12-20-forest-everton",
+   "competition": "PL",
+   "date": "2026-12-20",
+   "home": "Nottingham Forest",
+   "away": "Everton",
+   "probs": {
+    "H": 0.499,
+    "D": 0.256,
+    "A": 0.245
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+3%): Nottingham Forest hold a 19-point Club Elo rating edge",
+    "Season rhythm (+3%): Nottingham Forest have the better goal difference over the last 10",
+    "Shot threat (+2%): Nottingham Forest are putting more shots on target"
+   ]
+  },
+  {
+   "id": "PL-2026-12-20-sunderland-crystalpalace",
+   "competition": "PL",
+   "date": "2026-12-20",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "probs": {
+    "H": 0.507,
+    "D": 0.238,
+    "A": 0.256
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+4%): Sunderland hold a 51-point Club Elo rating edge",
+    "Season rhythm (+2%): Sunderland have the better goal difference over the last 10",
+    "Shot threat (-1%): Crystal Palace are putting more shots on target"
+   ]
+  },
+  {
+   "id": "PL-2026-12-20-arsenal-manunited",
+   "competition": "PL",
+   "date": "2026-12-20",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "probs": {
+    "H": 0.617,
+    "D": 0.233,
+    "A": 0.15
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+13%): Arsenal hold a 266-point Club Elo rating edge",
+    "Shot threat (-6%): Manchester United are putting more shots on target",
+    "Season rhythm (+3%): Arsenal have the better goal difference over the last 10"
+   ]
+  },
+  {
+   "id": "PD-2026-12-20-vallecano-malaga",
+   "competition": "PD",
+   "date": "2026-12-20",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "probs": {
+    "H": 0.602,
+    "D": 0.246,
+    "A": 0.152
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+9%): Rayo Vallecano hold a 113-point Club Elo rating edge",
+    "Shot threat (+5%): Rayo Vallecano are putting more shots on target",
+    "Season rhythm (+3%): Rayo Vallecano have the better goal difference over the last 10"
+   ]
+  },
+  {
+   "id": "PD-2026-12-20-celta-atletico",
+   "competition": "PD",
+   "date": "2026-12-20",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "probs": {
+    "H": 0.246,
+    "D": 0.275,
+    "A": 0.479
+   },
+   "pick": "A",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+20%): Atlético Madrid hold a 206-point Club Elo rating edge",
+    "Shot threat (-2%): Celta Vigo are putting more shots on target",
+    "Away attack (+2%): Atlético Madrid are scoring 2.4 goals a game lately"
+   ]
+  },
+  {
+   "id": "PD-2026-12-20-alaves-elche",
+   "competition": "PD",
+   "date": "2026-12-20",
+   "home": "Alavés",
+   "away": "Elche",
+   "probs": {
+    "H": 0.585,
+    "D": 0.234,
+    "A": 0.181
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+9%): Alavés hold a 81-point Club Elo rating edge",
+    "Shot threat (+6%): Alavés are putting more shots on target",
+    "Recent form (-3%): Alavés average 1.8 points a game over the last 5, Elche 0.4"
+   ]
+  },
+  {
+   "id": "PD-2026-12-20-getafe-levante",
+   "competition": "PD",
+   "date": "2026-12-20",
+   "home": "Getafe",
+   "away": "Levante",
+   "probs": {
+    "H": 0.438,
+    "D": 0.289,
+    "A": 0.272
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Home attack (+2%): Getafe are scoring 0.0 goals a game lately",
+    "Season rhythm (-2%): Levante have the better goal difference over the last 10",
+    "Class gap (-2%): Levante hold a 26-point Club Elo rating edge"
+   ]
+  },
+  {
+   "id": "PD-2026-12-20-deportivo-realmadrid",
+   "competition": "PD",
+   "date": "2026-12-20",
+   "home": "Deportivo",
+   "away": "Real Madrid",
+   "probs": {
+    "H": 0.136,
+    "D": 0.212,
+    "A": 0.653
+   },
+   "pick": "A",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+25%): Real Madrid hold a 340-point Club Elo rating edge",
+    "Road form (+6%): Real Madrid are taking 2.6 points a game away from home recently",
+    "Shot threat (+5%): Real Madrid are putting more shots on target"
+   ]
+  },
+  {
+   "id": "PL-2026-12-21-chelsea-astonvilla",
+   "competition": "PL",
+   "date": "2026-12-21",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "probs": {
+    "H": 0.292,
+    "D": 0.231,
+    "A": 0.477
+   },
+   "pick": "A",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (+13%): Aston Villa hold a 61-point Club Elo rating edge",
+    "Road form (+3%): Aston Villa are taking 2.2 points a game away from home recently",
+    "Shot threat (+3%): Aston Villa are putting more shots on target"
+   ]
+  },
+  {
+   "id": "PD-2026-12-21-bilbao-betis",
+   "competition": "PD",
+   "date": "2026-12-21",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "probs": {
+    "H": 0.394,
+    "D": 0.262,
+    "A": 0.343
+   },
+   "pick": "H",
+   "status": "upcoming",
+   "score": null,
+   "actual": null,
+   "low_confidence": false,
+   "storyline": [
+    "Class gap (-10%): Real Betis hold a 74-point Club Elo rating edge",
+    "Season rhythm (+4%): Athletic Club have the better goal difference over the last 10",
+    "Shot threat (+2%): Real Betis are putting more shots on target"
    ]
   }
  ]
